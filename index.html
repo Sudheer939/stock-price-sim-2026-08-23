@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NumPy Stock Simulation Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; color: #333; }
+        h1 { color: #2c3e50; }
+        pre { background-color: #eee; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .container { max-width: 800px; margin: 0 auto; background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        p strong { color: #555; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>NumPy Stock Price Simulation Output</h1>
+        <p>This page displays a sample output from the <code>simulate.py</code> script.</p>
+        <p>The script uses NumPy to simulate stock prices over time based on the Geometric Brownian Motion model. Below is a truncated view of one simulation path's daily prices.</p>
+
+        <h2>Simulation Parameters:</h2>
+        <ul>
+            <li><strong>Initial Price (S0):</strong> 100</li>
+            <li><strong>Annual Drift (Mu):</strong> 0.10</li>
+            <li><strong>Annual Volatility (Sigma):</strong> 0.20</li>
+            <li><strong>Time Steps (N_STEPS):</strong> 252 (e.g., trading days in a year)</li>
+        </ul>
+
+        <h2>Sample Simulation Path (Day 0 to Day 252 - truncated):</h2>
+        <pre>
+[100.0, 100.41, 101.4, 101.65, 101.63, 101.99, 102.3, 102.6, 102.93, 102.26,
+...
+104.99, 105.77, 106.12, 106.42, 106.66, 107.41, 108.12, 108.64, 108.91, 108.97]
+        </pre>
+        <p>To run your own simulation and see full outputs, execute <code>python simulate.py</code> in your terminal.</p>
+    </div>
+</body>
+</html>
